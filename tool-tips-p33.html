@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .computer{
+            display: inline-block;
+            position: relative;
+            cursor: pointer;
+           top: 30px;
+           left: 30px;
+        
+        }
+        .system{
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            font-weight: bold;
+            box-shadow: 0px 1px 3px 2px rgb(76, 76, 82 , 0.6);
+            margin: 0px;
+            padding: 3px;
+        }
+        .processor{
+            margin-top: 10px;
+            margin-left: 10px;
+            border-style: ridge;
+            box-shadow: 0.5px 0.5px 6px 2px rgb(124, 117, 117);
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        .p1{
+            margin-top: 6px;
+            margin-left: 3px;
+            margin-bottom: 0px;
+        }
+        .p2{
+            margin-left: 15px;
+            font-weight: bold;
+            margin-top: 0px;
+            margin-bottom: 0px;
+        }
+        .p3{
+            margin-left: 60px;
+            margin-bottom: 0px;
+            margin-top: 0px;
+        }
+        .p4{
+            margin-top: 0px;
+            margin-bottom: 0px;
+        }
+        .tooltip{
+            position: absolute;
+            display: flex;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s;
+            
+        }
+        .computer:hover .tooltip{
+            opacity: 1;
+        }
+       
+    </style>
+</head>
+<body>
+    <div class="computer">
+        <p class="system">HP LAPTOP</p>
+
+        <div class="tooltip">
+            <div class="processor">
+                <p class="p1">intel</p>
+                <p class="p2">CORE</p>
+                <P class="p3">i5</P>
+            </div>
+
+
+            <div class="processor">
+                <p class="p1">intel</p>
+                <p class="p2">iRIS<sub>x<sup>e</sup></sub></p>
+                <P class="p4">GRAPHICS</P>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
